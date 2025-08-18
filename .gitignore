@@ -5,7 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
-
-.ipynb_checkpoints\*.ipynb
+.python-version
+.ipynb_checkpoints/
+*.lock
 # Virtual environments
 .venv
